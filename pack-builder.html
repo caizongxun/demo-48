@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lichen-stone">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pack Weight & Kit Builder — Cairn & Ridge Outfitting</title>
+  <meta name="description" content="Cairn and Ridge Outfitting — ultralight shelters, storm-rated sleep systems, backcountry pack weight calculator, and trailhead outfitting in Bend, Oregon.">
+  <script>
+    (function(){try{var t=localStorage.getItem('cr_theme_v1');if(t==='lichen-stone'||t==='pine-night'||t==='glacier-slate'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Rubik:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Cairn and Ridge Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 18 L10 7 L14.5 13.5 L17 10 L21 18 Z"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cairn &amp; Ridge</span>
+          <span class="brand-sub">Alpine Outfitting · Bend, OR</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="mono" style="color:var(--accent);">01</span> Basecamp</a>
+        <a href="pack-builder.html" aria-current="page"><span class="mono" style="color:var(--accent);">02</span> Pack Builder</a>
+        <a href="outfitting.html"><span class="mono" style="color:var(--accent);">03</span> Outfitting</a>
+      </nav>
+      <div class="theme-bar" role="group" aria-label="Theme finish">
+        <button type="button" class="theme-btn" data-theme-pick="lichen-stone" aria-pressed="true"><span class="dot dot-lichen" aria-hidden="true"></span>Lichen</button>
+        <button type="button" class="theme-btn" data-theme-pick="pine-night" aria-pressed="false"><span class="dot dot-pine" aria-hidden="true"></span>Bivouac</button>
+        <button type="button" class="theme-btn" data-theme-pick="glacier-slate" aria-pressed="false"><span class="dot dot-glacier" aria-hidden="true"></span>Glacier</button>
+      </div>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav" aria-label="Mobile pages">
+          <a href="index.html"><span>Basecamp & Gear</span><span class="mono">01</span></a>
+          <a href="pack-builder.html"><span>Pack Weight Builder</span><span class="mono">02</span></a>
+          <a href="outfitting.html"><span>Outfitting & Repair</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-themes" role="group" aria-label="Mobile theme">
+          <button type="button" class="theme-btn" data-theme-pick="lichen-stone" aria-pressed="true"><span class="dot dot-lichen" aria-hidden="true"></span>Lichen</button>
+          <button type="button" class="theme-btn" data-theme-pick="pine-night" aria-pressed="false"><span class="dot dot-pine" aria-hidden="true"></span>Bivouac</button>
+          <button type="button" class="theme-btn" data-theme-pick="glacier-slate" aria-pressed="false"><span class="dot dot-glacier" aria-hidden="true"></span>Glacier</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div class="mono" style="color:var(--accent);">02 / Interactive Backcountry Base-Weight Calculator</div>
+          <h1 class="sec-title">Dial in your pack weight &amp; overnight thermal safety.</h1>
+          <p class="sec-desc">Select your trip length, expected alpine low temperature, Big-4 core gear, and camp essentials. Your exact base weight and thermal check update live and carry over to Page 03.</p>
+        </div>
+
+        <div class="builder-grid">
+          <div class="panel">
+            <div class="field-group">
+              <div class="group-label"><span>1. Trip Profile</span><span class="mono">Route Scope</span></div>
+              <div class="opt-grid-2">
+                <button type="button" class="opt-btn" data-kit-trip="Overnight Ridge" aria-pressed="false">Overnight Ridge<span>1 night · fast &amp; light</span></button>
+                <button type="button" class="opt-btn" data-kit-trip="3-Day Alpine Loop" aria-pressed="true">3-Day Alpine Loop<span>25–40 mi · Three Sisters</span></button>
+                <button type="button" class="opt-btn" data-kit-trip="5-Day Thru-Hike" aria-pressed="false">5-Day Thru-Hike<span>High mileage · PCT section</span></button>
+                <button type="button" class="opt-btn" data-kit-trip="4-Season Snow Camp" aria-pressed="false">4-Season Snow Camp<span>Exposed ridge · winter</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>2. Expected Overnight Low</span><span class="mono">Thermal Check</span></div>
+              <div class="opt-grid-4">
+                <button type="button" class="opt-btn tabular" data-kit-low="50" aria-pressed="false">50°F<span>Mild summer</span></button>
+                <button type="button" class="opt-btn tabular" data-kit-low="35" aria-pressed="false">35°F<span>Shoulder</span></button>
+                <button type="button" class="opt-btn tabular" data-kit-low="20" aria-pressed="true">20°F<span>Alpine frost</span></button>
+                <button type="button" class="opt-btn tabular" data-kit-low="5" aria-pressed="false">5°F<span>Snow camp</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>3. Shelter System</span><span class="mono">Big-4 #1</span></div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-kit-shelter="tarp" aria-pressed="false">Dyneema 1P<span>590 g · $495</span></button>
+                <button type="button" class="opt-btn" data-kit-shelter="dome" aria-pressed="true">Alpine Dome 2P<span>1,380 g · $385</span></button>
+                <button type="button" class="opt-btn" data-kit-shelter="winter" aria-pressed="false">Geodesic 4-Season<span>2,240 g · $640</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>4. Sleep Bag / Quilt</span><span class="mono">Big-4 #2</span></div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-kit-sleep="q40" aria-pressed="false">40°F Quilt<span>470 g · $295</span></button>
+                <button type="button" class="opt-btn" data-kit-sleep="b20" aria-pressed="true">20°F Alpine Bag<span>820 g · $420</span></button>
+                <button type="button" class="opt-btn" data-kit-sleep="b0" aria-pressed="false">0°F Expedition<span>1,340 g · $590</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>5. Sleeping Pad &amp; Pack</span><span class="mono">Big-4 #3 &amp; #4</span></div>
+              <div class="opt-grid-3" style="margin-bottom:8px;">
+                <button type="button" class="opt-btn" data-kit-pad="foam" aria-pressed="false">Foam Pad R-2.2<span>410 g · $55</span></button>
+                <button type="button" class="opt-btn" data-kit-pad="air3" aria-pressed="true">Air Pad R-4.5<span>430 g · $195</span></button>
+                <button type="button" class="opt-btn" data-kit-pad="air4" aria-pressed="false">Winter Pad R-6.8<span>640 g · $245</span></button>
+              </div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-kit-pack="p40" aria-pressed="false">40L Frameless<span>620 g · $265</span></button>
+                <button type="button" class="opt-btn" data-kit-pack="p55" aria-pressed="true">55L Alpine Frame<span>1,080 g · $340</span></button>
+                <button type="button" class="opt-btn" data-kit-pack="p70" aria-pressed="false">70L Hauler<span>1,690 g · $430</span></button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="group-label"><span>6. Camp Essentials</span><span class="mono">Toggle Any</span></div>
+              <div class="opt-grid-2">
+                <button type="button" class="addon-toggle" data-kit-extra="stove" aria-pressed="true"><span>Titanium Stove &amp; Kettle</span><span class="mono">215 g</span></button>
+                <button type="button" class="addon-toggle" data-kit-extra="filter" aria-pressed="true"><span>Squeeze Water Filter</span><span class="mono">85 g</span></button>
+                <button type="button" class="addon-toggle" data-kit-extra="hoody" aria-pressed="true"><span>850-Fill Down Hoody</span><span class="mono">310 g</span></button>
+                <button type="button" class="addon-toggle" data-kit-extra="poles" aria-pressed="false"><span>Carbon Trekking Poles</span><span class="mono">340 g</span></button>
+                <button type="button" class="addon-toggle" data-kit-extra="beacon" aria-pressed="true"><span>Satellite SOS Beacon</span><span class="mono">100 g</span></button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="pack-card" aria-live="polite">
+            <span id="packTierBadge" class="tier-badge mono tier-lw">LIGHTWEIGHT PACK</span>
+            <div class="mono" style="color:var(--fg-muted);">Calculated Base Weight</div>
+            <div id="packWeightMain" class="weight-big tabular">9 lb 12 oz</div>
+            <div id="packWeightMetric" class="mono" style="color:var(--fg-muted);">4.42 kg · Kit Value $2,161</div>
+            <div id="thermalBox" class="thermal-alert thermal-ok"></div>
+            <ul id="kitBreakdown" class="kit-lines"></ul>
+            <a class="btn btn-primary" style="width:100%;" href="outfitting.html">Carry Kit to Trailhead Outfitting &rarr;</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong style="color:var(--fg);font-family:var(--font-display);">Cairn &amp; Ridge Outfitting</strong> · 218 NW Bond St, Bend, OR 97703 · (541) 555-0162</div>
+      <div>outfitter@cairnandridge.example · Trailhead Desk 07:00–19:00 PST</div>
+    </div>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>

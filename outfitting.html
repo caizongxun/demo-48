@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="lichen-stone">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trailhead Outfitting & Repair — Cairn & Ridge Outfitting</title>
+  <meta name="description" content="Cairn and Ridge Outfitting — ultralight shelters, storm-rated sleep systems, backcountry pack weight calculator, and trailhead outfitting in Bend, Oregon.">
+  <script>
+    (function(){try{var t=localStorage.getItem('cr_theme_v1');if(t==='lichen-stone'||t==='pine-night'||t==='glacier-slate'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700;800&family=Rubik:wght@400;500;600;700&family=Spline+Sans+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Cairn and Ridge Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M3 18 L10 7 L14.5 13.5 L17 10 L21 18 Z"></path>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Cairn &amp; Ridge</span>
+          <span class="brand-sub">Alpine Outfitting · Bend, OR</span>
+        </span>
+      </a>
+      <nav class="page-nav" aria-label="Primary pages">
+        <a href="index.html"><span class="mono" style="color:var(--accent);">01</span> Basecamp</a>
+        <a href="pack-builder.html"><span class="mono" style="color:var(--accent);">02</span> Pack Builder</a>
+        <a href="outfitting.html" aria-current="page"><span class="mono" style="color:var(--accent);">03</span> Outfitting</a>
+      </nav>
+      <div class="theme-bar" role="group" aria-label="Theme finish">
+        <button type="button" class="theme-btn" data-theme-pick="lichen-stone" aria-pressed="true"><span class="dot dot-lichen" aria-hidden="true"></span>Lichen</button>
+        <button type="button" class="theme-btn" data-theme-pick="pine-night" aria-pressed="false"><span class="dot dot-pine" aria-hidden="true"></span>Bivouac</button>
+        <button type="button" class="theme-btn" data-theme-pick="glacier-slate" aria-pressed="false"><span class="dot dot-glacier" aria-hidden="true"></span>Glacier</button>
+      </div>
+      <button type="button" id="menuToggle" class="menu-toggle" aria-expanded="false" aria-controls="mobileDrawer" aria-label="Toggle menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="7" x2="21" y2="7"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="17" x2="21" y2="17"></line>
+        </svg>
+      </button>
+    </div>
+    <div id="mobileDrawer" class="mobile-drawer">
+      <div class="container">
+        <nav class="mobile-nav" aria-label="Mobile pages">
+          <a href="index.html"><span>Basecamp & Gear</span><span class="mono">01</span></a>
+          <a href="pack-builder.html"><span>Pack Weight Builder</span><span class="mono">02</span></a>
+          <a href="outfitting.html"><span>Outfitting & Repair</span><span class="mono">03</span></a>
+        </nav>
+        <div class="mobile-themes" role="group" aria-label="Mobile theme">
+          <button type="button" class="theme-btn" data-theme-pick="lichen-stone" aria-pressed="true"><span class="dot dot-lichen" aria-hidden="true"></span>Lichen</button>
+          <button type="button" class="theme-btn" data-theme-pick="pine-night" aria-pressed="false"><span class="dot dot-pine" aria-hidden="true"></span>Bivouac</button>
+          <button type="button" class="theme-btn" data-theme-pick="glacier-slate" aria-pressed="false"><span class="dot dot-glacier" aria-hidden="true"></span>Glacier</button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="sec-head">
+          <div class="mono" style="color:var(--accent);">03 / Bend Trailhead Outfitting &amp; Repair Bench</div>
+          <h1 class="sec-title">Custom torso fitting, 3-day demo kits &amp; seam repair.</h1>
+          <p class="sec-desc">Your Pack Builder configuration carries across automatically. Reserve a fitting bay, trial rental pack, or industrial ripstop &amp; zipper repair at our Bend workshop.</p>
+        </div>
+
+        <div class="outfit-grid">
+          <div class="panel">
+            <div class="mono" style="color:var(--accent);margin-bottom:10px;">Carried Kit From Pack Builder</div>
+            <div id="carriedKitSummary" class="carried-box"></div>
+            <div class="mono" style="color:var(--fg-muted);margin-bottom:8px;">Workshop Hours &amp; Trailhead Bench</div>
+            <p style="margin:0;font-size:0.88rem;color:var(--fg-muted);">
+              218 NW Bond St, Bend, OR 97703 · Open daily 07:00–19:00 PST. Same-day tent pole splinting, waterproof zipper slider replacements, and 100% rental-fee credit toward purchase within 30 days.
+            </p>
+          </div>
+
+          <form id="outfitForm" class="panel" novalidate>
+            <div class="field-group">
+              <div class="group-label"><span>Select Workshop Service</span><span class="mono">Bend Bench</span></div>
+              <div class="opt-grid-3">
+                <button type="button" class="opt-btn" data-outfit-mode="Custom Pack Fitting &amp; Load Check" aria-pressed="true">Pack Fitting<span>Torso &amp; hipbelt</span></button>
+                <button type="button" class="opt-btn" data-outfit-mode="3-Day Field Trial Rental" aria-pressed="false">3-Day Trial<span>Credit to purchase</span></button>
+                <button type="button" class="opt-btn" data-outfit-mode="Tent &amp; Down Gear Repair" aria-pressed="false">Gear Repair<span>Zip, pole &amp; patch</span></button>
+              </div>
+            </div>
+
+            <div class="form-grid">
+              <div class="field">
+                <label for="oName">Hiker Full Name</label>
+                <input id="oName" type="text" placeholder="Hannah Brooks" required>
+              </div>
+              <div class="field">
+                <label for="oEmail">Email Address</label>
+                <input id="oEmail" type="email" placeholder="hannah@example.com" required>
+              </div>
+              <div class="field">
+                <label for="oDate">Target Trailhead / Shop Date</label>
+                <input id="oDate" type="date" value="2027-07-18" required>
+              </div>
+              <div class="field">
+                <label for="oTorso">Estimated Torso Length</label>
+                <select id="oTorso">
+                  <option value="Small (15–17 in)">Small (15–17 in)</option>
+                  <option value="Medium (17–19 in)" selected>Medium (17–19 in)</option>
+                  <option value="Large (19–21 in)">Large (19–21 in)</option>
+                  <option value="Measure at Shop">Unsure — Measure at Shop</option>
+                </select>
+              </div>
+              <div class="field field-full">
+                <button type="submit" class="btn btn-primary" style="width:100%;">Reserve Bench Slot &amp; Issue Outfitter Ticket</button>
+              </div>
+            </div>
+            <div id="outfitErr" class="msg-box msg-err" role="alert" hidden></div>
+            <div id="outfitOk" class="msg-box msg-ok" role="status" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div><strong style="color:var(--fg);font-family:var(--font-display);">Cairn &amp; Ridge Outfitting</strong> · 218 NW Bond St, Bend, OR 97703 · (541) 555-0162</div>
+      <div>outfitter@cairnandridge.example · Trailhead Desk 07:00–19:00 PST</div>
+    </div>
+  </footer>
+  <script src="assets/app.js" defer></script>
+</body>
+</html>
